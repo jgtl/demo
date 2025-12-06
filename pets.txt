@@ -2,3 +2,4 @@ Ollie
 Zippers
 Max
 Buddy
+Froggy
